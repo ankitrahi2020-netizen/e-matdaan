@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-civic-navy: #0B1F3A;
+  --color-civic-navy-light: #16335B;
+  --color-civic-saffron: #FF9933;
+  --color-civic-green: #138808;
+  --color-civic-bg: #F7F9FC;
+  --font-sans: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  font-family: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  color: #0f172a;
+  background-color: #F7F9FC;
+}
+
+/* Visible accessible focus rings */
+*:focus-visible {
+  outline: 3px solid #FF9933;
+  outline-offset: 2px;
+}
+
+/* Text size accessibility scaling */
+html.text-size-sm { font-size: 14px; }
+html.text-size-base { font-size: 16px; }
+html.text-size-lg { font-size: 19px; }
+
+/* High contrast mode */
+html.high-contrast body {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+html.high-contrast .civic-card {
+  border: 2px solid #000000 !important;
+  box-shadow: none !important;
+}
+html.high-contrast button,
+html.high-contrast a {
+  text-decoration-thickness: 2px;
+}
+
+/* Reduce motion mode */
+html.reduce-motion *,
+html.reduce-motion *::before,
+html.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Minimum touch target helper */
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
